@@ -8,8 +8,8 @@ A low-code warehouse freight management system built using Airtable, featuring c
 ## Project Links
 
 - [Live Airtable Project](https://airtable.com/appn2y85ktAJOYYUL/shrjDIFE7LIWDO0NG)
-- [Customer Portal](https://airtable.com/appn2y85ktAJOYYUL/shrjDIFE7LIWDO0NG)
-- [Admin Dashboard](https://airtable.com/appn2y85ktAJOYYUL/shrjDIFE7LIWDO0NG)
+- [Customer Portal]([https://airtable.com/appn2y85ktAJOYYUL/shrjDIFE7LIWDO0NG](https://airtable.com/appn2y85ktAJOYYUL/pag9VWyE99BI7LZgZ)).
+- [Admin Dashboard](https://airtable.com/appn2y85ktAJOYYUL/pagAJBW9K7gFpqdoC)
 
 
 ## Key Features
